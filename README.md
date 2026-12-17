@@ -5,7 +5,7 @@
  * @author manducat
  * @authorId 1219418235590672485
  * @discorduser maziii1 
- * @donate https://ko-fi.com/manducat
+ * @devsupport https://ko-fi.com/manducat
  * @website link!
  * @inspo Kagane
  * @version 1
